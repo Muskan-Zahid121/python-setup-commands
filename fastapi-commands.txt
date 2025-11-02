@@ -1,0 +1,29 @@
+Make venv first using this command:
+
+python -m venv venv
+
+
+install fastapi:
+pip install "fastapi[standard]"
+pip install "tortoise-orm[asyncpg]"
+
+
+for password:
+pip install argon2-cffi
+
+
+for jwt:
+pip install PyJWT
+
+install requirements.txt:
+pip install -r .\requirements.txt
+
+make requirements file:
+pip freeze > requirements.txt
+
+
+Run:
+uvicorn main:app --reload
+
+
+folder structure: mvc + helpers
